@@ -1,6 +1,21 @@
 {
   "owner": "stethoscope-js",
   "repo": "action",
-  "version": "",
-  "url": "https://github.com/stethoscope-js/action"
+  "version": "v1.2.11",
+  "commit_sha": "46867e9a935aa91ce2d4112f56d54f43a9ad7374",
+  "url": "https://github.com/stethoscope-js/action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "node_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/node-artifacts/stethoscope-js/action/v1.2.11/sha256-c81dd18ee256efaadd81798166ea99911a4996c01745db36e363d55a7e94367f.tar.gz",
+    "sha256": "c81dd18ee256efaadd81798166ea99911a4996c01745db36e363d55a7e94367f",
+    "size_bytes": 23040200
+  },
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/stethoscope-js/action/v1.2.11/sha256-f3912a50ea4b0a62bbd7bf69606693b14d227108acb68a75bbdfb430b3ef06f6.tar.gz",
+    "sha256": "f3912a50ea4b0a62bbd7bf69606693b14d227108acb68a75bbdfb430b3ef06f6",
+    "size_bytes": 15123
+  }
 }
